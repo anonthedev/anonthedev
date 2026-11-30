@@ -10,8 +10,6 @@ b.tech cse, semester 5 at bennett university. previously a software engineering 
 
 **[slayshot](https://github.com/anonthedev/slayshot)** — turned long-form video into vertical, captioned clips: transcription, moment scoring, speaker detection, reframing and subtitles. the hosted product has shut down; the pipeline is open source.
 
-**shsb-fin** — a private finance tracking tool i built for my dad's work. it has a dashboard, an ai agent and filters, so he can find records without going back to a register or a spreadsheet.
-
 **[vecsearch](https://github.com/anonthedev/vecsearch)** — nearest-neighbor search in go, written to see where the time goes. brute-force and ivf indexes on glove embeddings, with measured recall and latency.
 
 ## reach me
