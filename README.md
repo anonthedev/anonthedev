@@ -1,6 +1,6 @@
 i build tools people actually use, and i want to make ai that makes learning easier and more personal.
 
-b.tech cse, semester 5 at bennett university. previously a software engineering intern at unusals.
+b.tech cse, semester 5 at bennett university. previously a software engineering intern at little unusual.
 
 ## work
 
